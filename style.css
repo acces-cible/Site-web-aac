@@ -383,3 +383,5 @@ button { cursor: pointer; border: none; font-family: inherit; background: none; 
   .nav-liens { display: none; }
   .nav-hamburger { display: flex; }
 }
+
+.nav-mobile-langue { display: block; width: 100%; margin-top: 14px; padding: 12px; background: transparent; color: var(--c-blanc); border: 1px solid rgba(255,255,255,.35); border-radius: var(--radius); font-family: var(--font-body); font-size: 14px; cursor: pointer; }
