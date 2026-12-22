@@ -147,6 +147,8 @@
   .caissons-grille { grid-template-columns: 1fr; }
   .etapes { grid-template-columns: 1fr; }
 }
+/* Écrans étroits : empêche les colonnes de déborder */
+@media (max-width: 900px) { .hero, .cta-inner { grid-template-columns: minmax(0,1fr); } .hero > *, .cta-inner > * { min-width: 0; } .hero .carnet-photo, .hero .carnet-photo-inner { max-width: 100%; box-sizing: border-box; } .hero .carnet-photo-inner > * { max-width: 100%; } }
 </style>
 </head>
 <body>

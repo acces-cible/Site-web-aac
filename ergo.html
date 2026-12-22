@@ -112,6 +112,16 @@
   .fiche-photo { justify-content: flex-start; }
   .fiche-contenu { padding: 0; }
 }
+/* Écrans étroits : empêche les colonnes de déborder */
+@media (max-width: 1100px) { .hero { grid-template-columns: minmax(0,1fr) minmax(0,400px); padding-left: 32px; padding-right: 32px; } }
+@media (max-width: 768px) {
+  .hero, .modele-fiche { grid-template-columns: minmax(0,1fr); }
+  .hero { padding-left: 0; padding-right: 0; }
+  .hero-texte, .hero-image { min-width: 0; }
+  .hero-image img, .hero-image .carnet-photo, .fiche-photo, .fiche-photo img { max-width: 100%; }
+  .hero-stat { padding-right: 14px; margin-right: 14px; min-width: 0; }
+  .comparatif-outer { overflow-x: auto; }
+}
 </style>
 </head>
 <body>

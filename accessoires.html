@@ -155,6 +155,14 @@
   .expand-item.ouvert .expand-panel { grid-template-columns: 1fr; }
 }
 @media (max-width: 540px) { .coussin-grille { grid-template-columns: 1fr; } }
+/* Écrans étroits : empêche les colonnes de déborder */
+.ancres-inner { min-width: 0; }
+@media (max-width: 900px) {
+  .deux-col, .siege-config { grid-template-columns: minmax(0,1fr); }
+  .deux-col > *, .siege-config > *, .liste-groupe { min-width: 0; }
+  #hors-standard div[style*="repeat(3"] { grid-template-columns: minmax(0,1fr) !important; gap: 24px !important; }
+  .standards-tableau { width: 100%; table-layout: fixed; overflow-wrap: anywhere; }
+}
 </style>
 </head>
 <body>
