@@ -184,7 +184,7 @@
       <div class="hero-carnet">
         <div class="hero-carnet-scotch"></div>
         <div class="hero-carnet-inner">
-          <img class="zoomable" src="images/Coussins/coussins leger moyen accentue.JPG" alt="Coussins de dos ERGO — contours léger, moyen et accentué"
+          <img class="zoomable" src="images/Coussins/coussins-leger-moyen-accentue-web.jpg" alt="Coussins de dos ERGO — contours léger, moyen et accentué"
                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
           <div class="hero-carnet-placeholder" style="display:none;"><span>Photo à venir</span></div>
           <div class="hero-carnet-caption">— Coussins & couleurs</div>
@@ -276,7 +276,7 @@
       <!-- Photo chaise -->
       <div style="width:100%;max-width:560px;height:480px;display:flex;align-items:center;justify-content:center;background:var(--c-parchemin);border-radius:8px;">
         <img id="couleur-chaise-img" class="zoomable"
-          src="images/Couleur/Chaise Grise R193 B193 G193 (1).png"
+          src="images/Couleur/chaise-grise-r193-b193-g193-1-web.jpg"
           alt="Chaise ERGO Gris moyen"
           style="max-width:100%;max-height:100%;object-fit:contain;transition:opacity .25s ease;mix-blend-mode:multiply;filter:brightness(1.08) contrast(1.05);">
       </div>
@@ -494,7 +494,7 @@ window.addEventListener('scroll', () => {
    dans le HTML), la valeur est le tableau ordonné des chemins.
    Avec une seule photo (ou aucune entrée ici), comportement normal. */
 const PHOTOS_ITEM = {
-  'photo-coussin-contour-leger': ['images/Coussins/coussin dos leger.JPG', 'images/Coussins/coussin contour dos leger 1.JPG', 'images/Coussins/coussin contour dos leger 2.JPG'],
+  'photo-coussin-contour-leger': ['images/Coussins/coussin-dos-leger-a.jpg', 'images/Coussins/coussin-contour-dos-leger-1-web.jpg', 'images/Coussins/coussin-dos-leger-b.jpg'],
 };
 
 /* Fonction-pont : conserve la même signature que l'ancien système local
@@ -616,7 +616,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Photo (carrousel générique — voir PHOTOS_ITEM)
     PHOTOS_ITEM['siege-photo'] = etat.ischion
-      ? ['images/Coussins/contour bloc ischion01.png', 'images/Coussins/contour bloc ischion02.png', 'images/Coussins/contour bloc ischion03.png']
+      ? ['images/Coussins/contour-bloc-ischion01-web.jpg', 'images/Coussins/contour-bloc-ischion02-web.jpg', 'images/Coussins/contour-bloc-ischion03-web.jpg']
       : null;
     construireZonePhoto('siege-photo', null, titre);
   }
@@ -932,19 +932,19 @@ function initSelecteurCeinture(id, config) {
 // ── SÉLECTEUR COULEURS — INCHANGÉ, hors scope du carrousel ──────
 (function() {
   const COULEURS = [
-    { fr:'Gris moyen',       en:'Medium grey',     hex:'#b0b0b0', img:'images/Couleur/Chaise Grise R193 B193 G193 (1).png' },
+    { fr:'Gris moyen',       en:'Medium grey',     hex:'#b0b0b0', img:'images/Couleur/chaise-grise-r193-b193-g193-1-web.jpg' },
     { fr:'Bleu marine',      en:'Navy blue',        hex:'#1e3a5f', img:'images/Couleur/Chaise Marine (1).png' },
-    { fr:'Bleu royal',       en:'Royal blue',       hex:'#3355cc', img:'images/Couleur/Chaise bleu royal R0 G34 B255 (1).png' },
-    { fr:'Rouge vin',        en:'Wine red',         hex:'#7b1d30', img:'images/Couleur/Chaise rouge vin (1).png' },
-    { fr:'Rouge',            en:'Red',              hex:'#cc1111', img:'images/Couleur/Chaise rouge R226 G0 B0 (1).png' },
-    { fr:'Caramel / Beige',  en:'Caramel / Beige',  hex:'#c07a35', img:'images/Couleur/Chaise beige-caramel R240 G217 B124 (1).png' },
-    { fr:'Noir',             en:'Black',            hex:'#1a1a1a', img:'images/Couleur/Chaise Noir (1).png' },
-    { fr:'Vert forêt',      en:'Forest green',     hex:'#2d5a27', img:'images/Couleur/Chaise vert foret (1).png' },
-    { fr:'Vert lime',        en:'Lime green',       hex:'#2be831', img:'images/Couleur/Chaise vert lime R43 G233 B49 (1).png' },
-    { fr:'Orange',           en:'Orange',           hex:'#e88a18', img:'images/Couleur/Chaise Orange R238 G138 B24 (1).png' },
-    { fr:'Aqua',             en:'Aqua',             hex:'#1bac8a', img:'images/Couleur/Chaise Aqua R27 G172 B138 (1).png' },
-    { fr:'Mauve',            en:'Mauve',            hex:'#b54df0', img:'images/Couleur/Chaise mauve R181 G77 B240 (1).png' },
-    { fr:'Rose',             en:'Pink',             hex:'#ff09e7', img:'images/Couleur/Chaise rose R255 G9 B231 (1).png' },
+    { fr:'Bleu royal',       en:'Royal blue',       hex:'#3355cc', img:'images/Couleur/chaise-bleu-royal-r0-g34-b255-1-web.jpg' },
+    { fr:'Rouge vin',        en:'Wine red',         hex:'#7b1d30', img:'images/Couleur/chaise-rouge-vin-1-web.jpg' },
+    { fr:'Rouge',            en:'Red',              hex:'#cc1111', img:'images/Couleur/chaise-rouge-r226-g0-b0-1-web.jpg' },
+    { fr:'Caramel / Beige',  en:'Caramel / Beige',  hex:'#c07a35', img:'images/Couleur/chaise-beige-caramel-r240-g217-b124-1-web.jpg' },
+    { fr:'Noir',             en:'Black',            hex:'#1a1a1a', img:'images/Couleur/chaise-noir-1-web.jpg' },
+    { fr:'Vert forêt',      en:'Forest green',     hex:'#2d5a27', img:'images/Couleur/chaise-vert-foret-1-web.jpg' },
+    { fr:'Vert lime',        en:'Lime green',       hex:'#2be831', img:'images/Couleur/chaise-vert-lime-r43-g233-b49-1-web.jpg' },
+    { fr:'Orange',           en:'Orange',           hex:'#e88a18', img:'images/Couleur/chaise-orange-r238-g138-b24-1-web.jpg' },
+    { fr:'Aqua',             en:'Aqua',             hex:'#1bac8a', img:'images/Couleur/chaise-aqua-r27-g172-b138-1-web.jpg' },
+    { fr:'Mauve',            en:'Mauve',            hex:'#b54df0', img:'images/Couleur/chaise-mauve-r181-g77-b240-1-web.jpg' },
+    { fr:'Rose',             en:'Pink',             hex:'#ff09e7', img:'images/Couleur/chaise-rose-r255-g9-b231-1-web.jpg' },
   ];
 
   const swatchContainer = document.getElementById('couleur-swatches');

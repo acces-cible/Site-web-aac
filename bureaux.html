@@ -149,6 +149,8 @@
 }
 /* Écrans étroits : empêche les colonnes de déborder */
 @media (max-width: 900px) { .hero, .cta-inner { grid-template-columns: minmax(0,1fr); } .hero > *, .cta-inner > * { min-width: 0; } .hero .carnet-photo, .hero .carnet-photo-inner { max-width: 100%; box-sizing: border-box; } .hero .carnet-photo-inner > * { max-width: 100%; } }
+/* Photos produit entières, sans recadrage */
+#caisson-dessus img, #caisson-devant img, #caisson-interieur img, #surface-fauteuil img, #hero-photo img { object-fit: contain; }
 </style>
 </head>
 <body>
@@ -324,7 +326,7 @@
 <script src="scripts.js"></script>
 <script src="carrousel.js"></script>
 <script>
-Carrousel.init('hero-photo', ['images/Bureaux/Bureau_sketch01.png'], { alt: 'Bureau adapté Accès-Cible' });
+Carrousel.init('hero-photo', ['images/Bureaux/hero-bureau.jpg'], { alt: 'Bureau adapté Accès-Cible' });
 
 // Sections sans photo réelle encore — placeholders gérés automatiquement par le composant
 Carrousel.init('patte-petite', [], { alt: 'Structure bois petite — photo à venir' });
@@ -333,14 +335,14 @@ Carrousel.init('patte-manivelle', [], { alt: 'Cadre métal manivelle — photo �
 Carrousel.init('patte-electrique-2', [], { alt: 'Cadre métal électrique 2 sections — photo à venir' });
 Carrousel.init('patte-electrique-3', [], { alt: 'Cadre métal électrique 3 sections — photo à venir' });
 Carrousel.init('surface-rebord', [], { alt: 'Rebord en plastique — photo à venir' });
-Carrousel.init('surface-decoupe', [], { alt: 'Découpe ventrale — photo à venir' });
+Carrousel.init('surface-decoupe', ['images/Bureaux/surface-decoupe.jpg'], { alt: 'Découpe ventrale' });
 Carrousel.init('surface-inclinable', [], { alt: 'Surface inclinable — photo à venir' });
-Carrousel.init('surface-fauteuil', [], { alt: 'Espace fauteuil roulant — photo à venir' });
+Carrousel.init('surface-fauteuil', ['images/Bureaux/surface-fauteuil.jpg'], { alt: 'Espace fauteuil roulant' });
 
 // Caissons : vraies photos du projet
-Carrousel.init('caisson-dessus', ['images/Bureaux/Caisson_2_sections__Ouverture_sur_le_dessus.png'], { alt: 'Caisson 2 sections, ouverture sur le dessus' });
-Carrousel.init('caisson-devant', ['images/Bureaux/Caisson_2_sections_extérieur__Ouverture_sur_le_devant.jpg'], { alt: 'Caisson 2-3 sections amovibles, ouverture sur le devant, extérieur' });
-Carrousel.init('caisson-interieur', ['images/Bureaux/Caisson_3_sections_extérieur__Ouverture_sur_le_devant.png'], { alt: 'Caisson 2-3 sections amovibles, ouverture sur le devant, intérieur' });
+Carrousel.init('caisson-dessus', ['images/Bureaux/caisson-dessus.jpg'], { alt: 'Caisson 2 sections, ouverture sur le dessus' });
+Carrousel.init('caisson-devant', ['images/Bureaux/caisson-exterieur-2.jpg', 'images/Bureaux/caisson-exterieur-3.jpg'], { alt: 'Caisson 2-3 sections amovibles, ouverture sur le devant, extérieur' });
+Carrousel.init('caisson-interieur', ['images/Bureaux/caisson-interieur-2.jpg', 'images/Bureaux/caisson-interieur-3.jpg'], { alt: 'Caisson 2-3 sections amovibles, ouverture sur le devant, intérieur' });
 </script>
 </body>
 </html>
