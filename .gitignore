@@ -6,3 +6,9 @@
 *.gform
 *.gmap
 *.gsite
+
+# Réglages locaux et fichiers temporaires : ne jamais publier
+.claude/
+.wrangler/
+node_modules/
+desktop.ini
