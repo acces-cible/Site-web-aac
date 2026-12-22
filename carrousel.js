@@ -88,7 +88,7 @@ const Carrousel = (function () {
   function placeholderHTML(label) {
     return '<div class="crsl-placeholder" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%;height:100%;color:var(--c-muted,#7a7060);font-size:12px;text-align:center;padding:16px;">' +
       '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="m21 15-5-5L5 21"/></svg>' +
-      '<span>' + (label || (window.langue === 'en' ? 'Photo coming soon' : 'Photo à venir')) + '</span></div>';
+      (label ? '<span>' + label + '</span>' : '<span data-fr="Photo à venir" data-en="Photo coming soon">' + (window.langue === 'en' ? 'Photo coming soon' : 'Photo à venir') + '</span>') + '</div>';
   }
 
   function construireStructure(id) {
