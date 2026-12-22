@@ -326,23 +326,31 @@
 <script src="scripts.js"></script>
 <script src="carrousel.js"></script>
 <script>
-Carrousel.init('hero-photo', ['images/Bureaux/hero-bureau.jpg'], { alt: 'Bureau adapté Accès-Cible' });
+const PHOTOS_BUREAUX = [
+  ['hero-photo', ['images/Bureaux/hero-bureau.jpg'], 'Bureau adapté Accès-Cible', 'Accès-Cible adapted desk'],
+  ['patte-petite', [], 'Structure bois petite — photo à venir', 'Small wood structure — photo coming soon'],
+  ['patte-moyenne', [], 'Structure bois moyenne — photo à venir', 'Medium wood structure — photo coming soon'],
+  ['patte-manivelle', [], 'Cadre métal manivelle — photo à venir', 'Crank metal frame — photo coming soon'],
+  ['patte-electrique-2', [], 'Cadre métal électrique 2 sections — photo à venir', '2-section electric metal frame — photo coming soon'],
+  ['patte-electrique-3', [], 'Cadre métal électrique 3 sections — photo à venir', '3-section electric metal frame — photo coming soon'],
+  ['surface-rebord', [], 'Rebord en plastique — photo à venir', 'Plastic edge guard — photo coming soon'],
+  ['surface-decoupe', ['images/Bureaux/surface-decoupe.jpg'], 'Découpe ventrale', 'Ventral cutout'],
+  ['surface-inclinable', [], 'Surface inclinable — photo à venir', 'Tilt surface — photo coming soon'],
+  ['surface-fauteuil', ['images/Bureaux/surface-fauteuil.jpg'], 'Espace fauteuil roulant', 'Wheelchair clearance'],
+  ['caisson-dessus', ['images/Bureaux/caisson-dessus.jpg'], 'Caisson 2 sections, ouverture sur le dessus', '2-section unit, top opening'],
+  ['caisson-devant', ['images/Bureaux/caisson-exterieur-2.jpg', 'images/Bureaux/caisson-exterieur-3.jpg'], 'Caisson 2-3 sections amovibles, ouverture sur le devant, extérieur', '2-3 section removable unit, front opening, external'],
+  ['caisson-interieur', ['images/Bureaux/caisson-interieur-2.jpg', 'images/Bureaux/caisson-interieur-3.jpg'], 'Caisson 2-3 sections amovibles, ouverture sur le devant, intérieur', '2-3 section removable unit, front opening, internal'],
+];
+function initPhotos() {
+  const en = window.langue === 'en';
+  PHOTOS_BUREAUX.forEach(([id, photos, fr, ang]) => Carrousel.init(id, photos, { alt: en ? ang : fr }));
+}
+initPhotos();
+document.addEventListener('langueChange', initPhotos);
 
 // Sections sans photo réelle encore — placeholders gérés automatiquement par le composant
-Carrousel.init('patte-petite', [], { alt: 'Structure bois petite — photo à venir' });
-Carrousel.init('patte-moyenne', [], { alt: 'Structure bois moyenne — photo à venir' });
-Carrousel.init('patte-manivelle', [], { alt: 'Cadre métal manivelle — photo à venir' });
-Carrousel.init('patte-electrique-2', [], { alt: 'Cadre métal électrique 2 sections — photo à venir' });
-Carrousel.init('patte-electrique-3', [], { alt: 'Cadre métal électrique 3 sections — photo à venir' });
-Carrousel.init('surface-rebord', [], { alt: 'Rebord en plastique — photo à venir' });
-Carrousel.init('surface-decoupe', ['images/Bureaux/surface-decoupe.jpg'], { alt: 'Découpe ventrale' });
-Carrousel.init('surface-inclinable', [], { alt: 'Surface inclinable — photo à venir' });
-Carrousel.init('surface-fauteuil', ['images/Bureaux/surface-fauteuil.jpg'], { alt: 'Espace fauteuil roulant' });
 
 // Caissons : vraies photos du projet
-Carrousel.init('caisson-dessus', ['images/Bureaux/caisson-dessus.jpg'], { alt: 'Caisson 2 sections, ouverture sur le dessus' });
-Carrousel.init('caisson-devant', ['images/Bureaux/caisson-exterieur-2.jpg', 'images/Bureaux/caisson-exterieur-3.jpg'], { alt: 'Caisson 2-3 sections amovibles, ouverture sur le devant, extérieur' });
-Carrousel.init('caisson-interieur', ['images/Bureaux/caisson-interieur-2.jpg', 'images/Bureaux/caisson-interieur-3.jpg'], { alt: 'Caisson 2-3 sections amovibles, ouverture sur le devant, intérieur' });
 </script>
 </body>
 </html>

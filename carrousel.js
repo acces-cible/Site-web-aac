@@ -88,7 +88,7 @@ const Carrousel = (function () {
   function placeholderHTML(label) {
     return '<div class="crsl-placeholder" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%;height:100%;color:var(--c-muted,#7a7060);font-size:12px;text-align:center;padding:16px;">' +
       '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="m21 15-5-5L5 21"/></svg>' +
-      '<span>' + (label || 'Photo à venir') + '</span></div>';
+      '<span>' + (label || (window.langue === 'en' ? 'Photo coming soon' : 'Photo à venir')) + '</span></div>';
   }
 
   function construireStructure(id) {
@@ -104,7 +104,7 @@ const Carrousel = (function () {
     const plusieurs = z.photos.length > 1;
     el.innerHTML =
       '<img src="' + z.photos[z.index] + '" alt="' + (z.alt || '') + '" ' +
-        'onerror="this.style.display=\'none\';this.insertAdjacentHTML(\'afterend\', Carrousel._placeholderHTML(\'' + (z.alt || 'Photo à venir').replace(/'/g, "\\'") + '\'))">' +
+        'onerror="this.style.display=\'none\';this.insertAdjacentHTML(\'afterend\', Carrousel._placeholderHTML(this.getAttribute(\'alt\')))">' +
       (plusieurs ? '<button class="crsl-fleche gauche" aria-label="Photo précédente" onclick="Carrousel.prev(\'' + id + '\')">' + SVG_GAUCHE + '</button>' : '') +
       (plusieurs ? '<button class="crsl-fleche droite" aria-label="Photo suivante" onclick="Carrousel.next(\'' + id + '\')">' + SVG_DROITE + '</button>' : '') +
       (z.zoom ? '<button class="crsl-zoom" aria-label="Agrandir la photo" onclick="Carrousel.openLightbox(\'' + id + '\')">' + SVG_ZOOM + '</button>' : '') +
@@ -141,7 +141,7 @@ const Carrousel = (function () {
     const dotsActuels = el.querySelectorAll('.crsl-dot').length;
     const structureValide = z.photos.length
       ? (img && !placeholderResiduel && dotsActuels === (z.photos.length > 1 ? z.photos.length : 0))
-      : !img;
+      : false; // placeholder : reconstruit pour suivre la langue
 
     if (!structureValide) {
       construireStructure(id);

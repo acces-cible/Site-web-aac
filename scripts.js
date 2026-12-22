@@ -82,7 +82,7 @@ function initNav() {
 }
 document.addEventListener('DOMContentLoaded', () => {
   chargerComposant('nav.html',    'nav-container',    initNav);
-  chargerComposant('footer.html', 'footer-container', null);
+  chargerComposant('footer.html', 'footer-container', appliquerTexteLangue);
   initLightbox();
 });
 /* ── MENU HAMBURGER ── */
